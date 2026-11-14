@@ -1,0 +1,103 @@
+{
+  "schema": "fabric-lab.ci-receipt.v1",
+  "evidence_kind": "Observed GitHub Actions API status and artifact metadata; archive was not downloaded.",
+  "workflow_run": {
+    "id": 43618043314,
+    "url": "https://github.com/OnixResearch/fabric-lab/actions/runs/43618043314",
+    "head_sha": "2a12d1a158eee903e9641826e0b24c5b991b8ec0",
+    "status": "completed",
+    "conclusion": "success",
+    "run_attempt": 1,
+    "created_at": "2026-11-14T16:53:13Z",
+    "updated_at": "2026-11-14T16:54:07Z"
+  },
+  "configured_runner": "ubuntu-24.04",
+  "scope": "Pinned Nix checks, build, tests, formatting, Clippy, doctest command and authored seed experiment. No live owner integration, model/learner or physical performance qualification.",
+  "jobs": [
+    {
+      "id": 132517319654,
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "run_id": 43618043314,
+      "logs_url": null,
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1
+        },
+        {
+          "name": "Check out exact source",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2
+        },
+        {
+          "name": "Install Nix",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3
+        },
+        {
+          "name": "Check pinned package, tests, formatting and lints",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4
+        },
+        {
+          "name": "Build the CLI",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5
+        },
+        {
+          "name": "Run the authored seed experiment",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6
+        },
+        {
+          "name": "Retain benchmark evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7
+        },
+        {
+          "name": "Post Check out exact source",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15
+        }
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 14122318758,
+      "name": "fabric-lab-seed-2a12d1a158eee903e9641826e0b24c5b991b8ec0",
+      "size_in_bytes": 3397,
+      "url": "https://api.github.com/repos/OnixResearch/fabric-lab/actions/artifacts/14122318758",
+      "archive_download_url": "https://api.github.com/repos/OnixResearch/fabric-lab/actions/artifacts/14122318758/zip",
+      "expired": false,
+      "created_at": "2026-11-14T16:54:04Z",
+      "expires_at": "2026-11-28T16:54:04Z",
+      "updated_at": "2026-11-14T16:54:04Z",
+      "digest": "sha256:c2f0eb616b83adb504ea4b1c11e851addc1c7dc439672e8023d6df0808669de9",
+      "workflow_run": {
+        "id": 43618043314,
+        "repository_id": 1457961136,
+        "head_repository_id": 1457961136,
+        "head_branch": "main",
+        "head_sha": "2a12d1a158eee903e9641826e0b24c5b991b8ec0"
+      }
+    }
+  ]
+}

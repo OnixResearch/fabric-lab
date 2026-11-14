@@ -52,3 +52,7 @@ The user chose a standalone fabric lab from the previously proposed Systems Lab 
 - [Seed OpenSpec change](openspec/changes/seed-shared-link-comparison/proposal.md)
 - [Executed bootstrap evidence](evidence/bootstrap/README.md)
 - [How the labs fit together](docs/lab-map.md)
+
+## Validation
+
+The seed passed 11 tests, formatting and Clippy with warnings denied. Two local runs produced byte-identical artifacts. [GitHub CI](https://github.com/OnixResearch/fabric-lab/actions/runs/43618043314) passed the pinned Nix checks, build and seed experiment on its Linux runner. [Retained evidence](evidence/bootstrap/README.md) records the exact scope, source hashes and results.
