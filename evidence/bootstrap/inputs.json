@@ -1,0 +1,13 @@
+{"schema":"fabric-lab.inputs.v1","scenario_id":"shared-link-v1","link_bytes_per_tick":2,"queue_capacity":2,"horizon_ticks":64,"artifacts":[{"artifact":{"name":"weights","generation":1},"expected_payload":[65,66,67,68,69,70]},
+{"artifact":{"name":"weights","generation":2},"expected_payload":[85,86,87,88,89,90]},
+{"artifact":{"name":"corrupt-case","generation":1},"expected_payload":[71,79,79,68]},
+{"artifact":{"name":"truncate-case","generation":1},"expected_payload":[87,72,79,76,69]},
+{"artifact":{"name":"interrupt-case","generation":1},"expected_payload":[82,69,83,85,77,69]}],"requests":[{"id":"local","source":"origin","destination":"origin","artifact":{"name":"weights","generation":1},"arrival_tick":0,"cache_allowed":true,"fault":"none","interrupt_after_bytes":null},
+{"id":"first","source":"origin","destination":"cpu-a","artifact":{"name":"weights","generation":1},"arrival_tick":0,"cache_allowed":true,"fault":"none","interrupt_after_bytes":null},
+{"id":"repeat","source":"origin","destination":"cpu-a","artifact":{"name":"weights","generation":1},"arrival_tick":0,"cache_allowed":true,"fault":"none","interrupt_after_bytes":null},
+{"id":"other-destination","source":"origin","destination":"accelerator-b","artifact":{"name":"weights","generation":1},"arrival_tick":0,"cache_allowed":true,"fault":"none","interrupt_after_bytes":null},
+{"id":"new-generation","source":"origin","destination":"cpu-a","artifact":{"name":"weights","generation":2},"arrival_tick":0,"cache_allowed":true,"fault":"none","interrupt_after_bytes":null},
+{"id":"corrupt","source":"origin","destination":"cpu-a","artifact":{"name":"corrupt-case","generation":1},"arrival_tick":0,"cache_allowed":false,"fault":"corrupt","interrupt_after_bytes":null},
+{"id":"truncate","source":"origin","destination":"cpu-a","artifact":{"name":"truncate-case","generation":1},"arrival_tick":0,"cache_allowed":false,"fault":"truncate","interrupt_after_bytes":null},
+{"id":"interrupt","source":"origin","destination":"cpu-a","artifact":{"name":"interrupt-case","generation":1},"arrival_tick":0,"cache_allowed":false,"fault":"interrupt","interrupt_after_bytes":2},
+{"id":"repeat-late","source":"origin","destination":"cpu-a","artifact":{"name":"weights","generation":1},"arrival_tick":0,"cache_allowed":true,"fault":"none","interrupt_after_bytes":null}],"initial_cache":[]}
