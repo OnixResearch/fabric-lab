@@ -56,3 +56,7 @@ The user chose a standalone fabric lab from the previously proposed Systems Lab 
 ## Validation
 
 The seed passed 11 tests, formatting and Clippy with warnings denied. Two local runs produced byte-identical artifacts. [GitHub CI](https://github.com/OnixResearch/fabric-lab/actions/runs/43618043314) passed the pinned Nix checks, build and seed experiment on its Linux runner. [Retained evidence](evidence/bootstrap/README.md) records the exact scope, source hashes and results.
+
+## License
+
+Dual-licensed under [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE), at your option.

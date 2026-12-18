@@ -1,6 +1,6 @@
 # Why
 
-Two of the 4 active `proposed_only` no-go blockers in `/home/brittonr/git/onix-labs-mneme` come directly from `fabric-lab/shared-link-v1`:
+Two of the 4 active `proposed_only` no-go blockers in `onix-labs-mneme` come directly from `fabric-lab/shared-link-v1`:
 
 - Both `arm:direct` and `arm:verified-cache` fail **`3/9` requests** (`corrupt`, `truncate`, `interrupt` after 2 bytes) because the transfer model performs whole-payload byte checks with zero chunk-level verification or resumable retry.
 - Emitted `shared-link-v1` runs are currently `@unpinned` (`targetRepo: null`), preventing `onix-labs-mneme` from tracking revision staleness or clearing `retested_blocker`.
